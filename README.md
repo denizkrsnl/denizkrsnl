@@ -4,10 +4,10 @@ I'm a Computer Science student at the Polish-Japanese Academy of Information Tec
 
 ## About Me
 
-- 🎓 Computer Science student
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 💻 Passionate about software development and problem-solving
-- 🌱 Currently improving my programming and software engineering skills
+-  Computer Science student
+-  Interested in Artificial Intelligence and Machine Learning
+-  Passionate about software development and problem-solving
+-  Currently improving my programming and software engineering skills
 
 ## Languages & Technologies
 
